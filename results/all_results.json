@@ -1,0 +1,620 @@
+{
+  "testset": [
+    {
+      "file": "course_kimono_portrait.png",
+      "label": "Kimono-人像",
+      "resolution": "384x256"
+    },
+    {
+      "file": "course_kimono_house.png",
+      "label": "Kimono-古建",
+      "resolution": "384x256"
+    },
+    {
+      "file": "course_basketball.png",
+      "label": "Basketball-运动",
+      "resolution": "384x256"
+    },
+    {
+      "file": "sk_astronaut.png",
+      "label": "Astronaut-高对比",
+      "resolution": "384x256"
+    },
+    {
+      "file": "sk_coffee.png",
+      "label": "Coffee-静物",
+      "resolution": "384x256"
+    },
+    {
+      "file": "sk_chelsea.png",
+      "label": "Chelsea-细毛发",
+      "resolution": "384x256"
+    }
+  ],
+  "steps": 2000,
+  "N_list": [
+    1000,
+    2000,
+    3500,
+    5000
+  ],
+  "avg_jpeg": [
+    {
+      "bpp": 0.2834,
+      "psnr": 26.9485,
+      "ssim": 0.75298,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 0.4787,
+      "psnr": 29.4003,
+      "ssim": 0.83312,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 0.7139,
+      "psnr": 31.1381,
+      "ssim": 0.8771,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 0.8994,
+      "psnr": 32.1436,
+      "ssim": 0.8987,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 1.2315,
+      "psnr": 33.5718,
+      "ssim": 0.92054,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 1.8157,
+      "psnr": 35.5419,
+      "ssim": 0.94511,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    }
+  ],
+  "avg_jp2": [
+    {
+      "bpp": 0.3004,
+      "psnr": 26.8835,
+      "ssim": 0.72069,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 0.4786,
+      "psnr": 28.5304,
+      "ssim": 0.77743,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 0.7476,
+      "psnr": 30.2261,
+      "ssim": 0.82744,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 1.1947,
+      "psnr": 32.447,
+      "ssim": 0.87839,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 1.9968,
+      "psnr": 35.3543,
+      "ssim": 0.92693,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    },
+    {
+      "bpp": 2.9944,
+      "psnr": 38.1466,
+      "ssim": 0.95357,
+      "fp32_psnr": null,
+      "quant_drop": null,
+      "encode_sec": null,
+      "decode_fps": null,
+      "pos_bits": null,
+      "chol_bits": null,
+      "col_bits": null
+    }
+  ],
+  "avg_baseline_rd": {
+    "1000": {
+      "bpp": 0.6338,
+      "psnr": 28.0949,
+      "ssim": 0.77942,
+      "fp32_psnr": 28.906,
+      "quant_drop": 0.8112,
+      "encode_sec": 8.39,
+      "decode_fps": 912.9,
+      "pos_bits": 24000.0,
+      "chol_bits": 19046.7,
+      "col_bits": 19144.5
+    },
+    "2000": {
+      "bpp": 1.1086,
+      "psnr": 29.9309,
+      "ssim": 0.85896,
+      "fp32_psnr": 32.356,
+      "quant_drop": 2.4251,
+      "encode_sec": 8.37,
+      "decode_fps": 918.3,
+      "pos_bits": 48000.0,
+      "chol_bits": 30668.2,
+      "col_bits": 30197.7
+    },
+    "3500": {
+      "bpp": 1.8206,
+      "psnr": 30.9427,
+      "ssim": 0.89523,
+      "fp32_psnr": 35.2119,
+      "quant_drop": 4.2692,
+      "encode_sec": 9.74,
+      "decode_fps": 465.2,
+      "pos_bits": 84000.0,
+      "chol_bits": 48069.3,
+      "col_bits": 46791.0
+    },
+    "5000": {
+      "bpp": 2.5263,
+      "psnr": 31.5767,
+      "ssim": 0.91132,
+      "fp32_psnr": 37.2611,
+      "quant_drop": 5.6844,
+      "encode_sec": 15.67,
+      "decode_fps": 276.6,
+      "pos_bits": 120000.0,
+      "chol_bits": 65228.0,
+      "col_bits": 63003.7
+    }
+  },
+  "avg_ours_rd": {
+    "1000": {
+      "bpp": 0.4388,
+      "psnr": 28.1772,
+      "ssim": 0.76475,
+      "fp32_psnr": 28.7749,
+      "quant_drop": 0.5977,
+      "encode_sec": 12.98,
+      "decode_fps": 989.6,
+      "pos_bits": 14187.8,
+      "chol_bits": 12992.2,
+      "col_bits": 15842.7
+    },
+    "2000": {
+      "bpp": 0.8412,
+      "psnr": 30.7499,
+      "ssim": 0.85826,
+      "fp32_psnr": 31.8441,
+      "quant_drop": 1.0942,
+      "encode_sec": 13.18,
+      "decode_fps": 982.8,
+      "pos_bits": 24344.0,
+      "chol_bits": 29943.8,
+      "col_bits": 28296.2
+    },
+    "3500": {
+      "bpp": 1.418,
+      "psnr": 32.3135,
+      "ssim": 0.90064,
+      "fp32_psnr": 33.9425,
+      "quant_drop": 1.629,
+      "encode_sec": 13.19,
+      "decode_fps": 458.5,
+      "pos_bits": 38714.0,
+      "chol_bits": 54938.0,
+      "col_bits": 45628.2
+    },
+    "5000": {
+      "bpp": 1.9645,
+      "psnr": 33.1476,
+      "ssim": 0.91584,
+      "fp32_psnr": 35.1306,
+      "quant_drop": 1.983,
+      "encode_sec": 17.78,
+      "decode_fps": 275.7,
+      "pos_bits": 52240.7,
+      "chol_bits": 79228.8,
+      "col_bits": 61536.3
+    }
+  },
+  "bd_metrics": {
+    "ours_vs_baseline_bd_psnr_db": 1.7449,
+    "ours_vs_baseline_bd_rate_pct": -41.43,
+    "ours_vs_jp2_bd_psnr_db": -0.4463,
+    "ours_vs_jp2_bd_rate_pct": 6.17
+  },
+  "ablation_n2500": {
+    "V0_Baseline": {
+      "name": "GaussianImage 复现基线",
+      "bpp": 1.3466,
+      "psnr": 30.405,
+      "ssim": 0.87482,
+      "fp32_psnr": 33.4429,
+      "quant_drop": 3.038,
+      "encode_sec": 8.5,
+      "decode_fps": 806.4,
+      "pos_bits": 60000.0,
+      "chol_bits": 36527.5,
+      "col_bits": 35741.5
+    },
+    "V1_EGSI": {
+      "name": "+ M1 边缘显著初始化",
+      "bpp": 1.3486,
+      "psnr": 30.9589,
+      "ssim": 0.87943,
+      "fp32_psnr": 34.5652,
+      "quant_drop": 3.6063,
+      "encode_sec": 8.85,
+      "decode_fps": 775.9,
+      "pos_bits": 60000.0,
+      "chol_bits": 36529.3,
+      "col_bits": 35934.2
+    },
+    "V2_FSJL": {
+      "name": "+ M1 + M2 频域结构损失",
+      "bpp": 1.3485,
+      "psnr": 30.9409,
+      "ssim": 0.8814,
+      "fp32_psnr": 34.2449,
+      "quant_drop": 3.304,
+      "encode_sec": 13.09,
+      "decode_fps": 810.0,
+      "pos_bits": 60000.0,
+      "chol_bits": 36422.5,
+      "col_bits": 36026.7
+    },
+    "V3_EDQAT": {
+      "name": "+ M1 + M2 + M3a 重分配与QAT",
+      "bpp": 1.2486,
+      "psnr": 31.4296,
+      "ssim": 0.8793,
+      "fp32_psnr": 32.7024,
+      "quant_drop": 1.2728,
+      "encode_sec": 14.1,
+      "decode_fps": 774.5,
+      "pos_bits": 50000.0,
+      "chol_bits": 38354.5,
+      "col_bits": 34272.8
+    },
+    "V4_Full": {
+      "name": "完整 EF-GaussianImage (+M3b SP-DPCM)",
+      "bpp": 1.038,
+      "psnr": 31.4456,
+      "ssim": 0.87866,
+      "fp32_psnr": 32.7056,
+      "quant_drop": 1.26,
+      "encode_sec": 13.93,
+      "decode_fps": 779.2,
+      "pos_bits": 29259.5,
+      "chol_bits": 38400.5,
+      "col_bits": 34264.5
+    }
+  },
+  "per_image_n2000": {
+    "course_kimono_portrait.png": {
+      "label": "Kimono-人像",
+      "base": {
+        "psnr": 28.9249,
+        "ssim": 0.81637,
+        "bpp": 1.11154,
+        "decode_fps": 988.9,
+        "bits_breakdown": {
+          "total_bits": 109269,
+          "header_bits": 112,
+          "pos_bits": 48000,
+          "chol_bits": 30758,
+          "col_bits": 30399
+        },
+        "encode_sec": 8.264,
+        "fp32_psnr": 30.8481,
+        "fp32_ssim": 0.84943,
+        "quant_drop_db": 1.9232
+      },
+      "ours": {
+        "psnr": 29.8974,
+        "ssim": 0.82378,
+        "bpp": 0.84896,
+        "decode_fps": 941.6,
+        "bits_breakdown": {
+          "total_bits": 83456,
+          "header_bits": 112,
+          "pos_bits": 24406,
+          "chol_bits": 30482,
+          "col_bits": 28456
+        },
+        "encode_sec": 14.436,
+        "fp32_psnr": 30.5301,
+        "fp32_ssim": 0.83527,
+        "quant_drop_db": 0.6327
+      },
+      "jpeg": {
+        "bpp": 0.78621,
+        "psnr": 30.9613,
+        "ssim": 0.8652
+      }
+    },
+    "course_kimono_house.png": {
+      "label": "Kimono-古建",
+      "base": {
+        "psnr": 29.4171,
+        "ssim": 0.82507,
+        "bpp": 1.10691,
+        "decode_fps": 887.6,
+        "bits_breakdown": {
+          "total_bits": 108814,
+          "header_bits": 112,
+          "pos_bits": 48000,
+          "chol_bits": 30629,
+          "col_bits": 30073
+        },
+        "encode_sec": 7.734,
+        "fp32_psnr": 31.3214,
+        "fp32_ssim": 0.85411,
+        "quant_drop_db": 1.9043
+      },
+      "ours": {
+        "psnr": 29.798,
+        "ssim": 0.81852,
+        "bpp": 0.84033,
+        "decode_fps": 996.9,
+        "bits_breakdown": {
+          "total_bits": 82608,
+          "header_bits": 112,
+          "pos_bits": 24258,
+          "chol_bits": 30334,
+          "col_bits": 27904
+        },
+        "encode_sec": 12.058,
+        "fp32_psnr": 30.721,
+        "fp32_ssim": 0.84012,
+        "quant_drop_db": 0.923
+      },
+      "jpeg": {
+        "bpp": 0.85946,
+        "psnr": 31.6398,
+        "ssim": 0.88262
+      }
+    },
+    "course_basketball.png": {
+      "label": "Basketball-运动",
+      "base": {
+        "psnr": 30.5152,
+        "ssim": 0.89589,
+        "bpp": 1.10478,
+        "decode_fps": 975.5,
+        "bits_breakdown": {
+          "total_bits": 108604,
+          "header_bits": 112,
+          "pos_bits": 48000,
+          "chol_bits": 30628,
+          "col_bits": 29864
+        },
+        "encode_sec": 9.511,
+        "fp32_psnr": 34.0732,
+        "fp32_ssim": 0.92222,
+        "quant_drop_db": 3.558
+      },
+      "ours": {
+        "psnr": 32.1211,
+        "ssim": 0.89825,
+        "bpp": 0.83778,
+        "decode_fps": 925.7,
+        "bits_breakdown": {
+          "total_bits": 82357,
+          "header_bits": 112,
+          "pos_bits": 24484,
+          "chol_bits": 29628,
+          "col_bits": 28133
+        },
+        "encode_sec": 13.831,
+        "fp32_psnr": 33.5801,
+        "fp32_ssim": 0.9113,
+        "quant_drop_db": 1.459
+      },
+      "jpeg": {
+        "bpp": 0.80518,
+        "psnr": 32.3813,
+        "ssim": 0.90589
+      }
+    },
+    "sk_astronaut.png": {
+      "label": "Astronaut-高对比",
+      "base": {
+        "psnr": 27.313,
+        "ssim": 0.84918,
+        "bpp": 1.10914,
+        "decode_fps": 845.1,
+        "bits_breakdown": {
+          "total_bits": 109033,
+          "header_bits": 112,
+          "pos_bits": 48000,
+          "chol_bits": 30751,
+          "col_bits": 30170
+        },
+        "encode_sec": 7.538,
+        "fp32_psnr": 29.8947,
+        "fp32_ssim": 0.90398,
+        "quant_drop_db": 2.5817
+      },
+      "ours": {
+        "psnr": 28.7542,
+        "ssim": 0.84883,
+        "bpp": 0.86725,
+        "decode_fps": 975.6,
+        "bits_breakdown": {
+          "total_bits": 85254,
+          "header_bits": 112,
+          "pos_bits": 24231,
+          "chol_bits": 28573,
+          "col_bits": 32338
+        },
+        "encode_sec": 11.911,
+        "fp32_psnr": 29.9043,
+        "fp32_ssim": 0.87561,
+        "quant_drop_db": 1.1501
+      },
+      "jpeg": {
+        "bpp": 0.85278,
+        "psnr": 29.939,
+        "ssim": 0.89825
+      }
+    },
+    "sk_coffee.png": {
+      "label": "Coffee-静物",
+      "base": {
+        "psnr": 30.2081,
+        "ssim": 0.85736,
+        "bpp": 1.10887,
+        "decode_fps": 939.1,
+        "bits_breakdown": {
+          "total_bits": 109006,
+          "header_bits": 112,
+          "pos_bits": 48000,
+          "chol_bits": 30469,
+          "col_bits": 30425
+        },
+        "encode_sec": 7.921,
+        "fp32_psnr": 32.2554,
+        "fp32_ssim": 0.89415,
+        "quant_drop_db": 2.0473
+      },
+      "ours": {
+        "psnr": 30.8444,
+        "ssim": 0.84939,
+        "bpp": 0.84292,
+        "decode_fps": 1002.6,
+        "bits_breakdown": {
+          "total_bits": 82862,
+          "header_bits": 112,
+          "pos_bits": 24370,
+          "chol_bits": 30305,
+          "col_bits": 28075
+        },
+        "encode_sec": 13.002,
+        "fp32_psnr": 31.8415,
+        "fp32_ssim": 0.8715,
+        "quant_drop_db": 0.9971
+      },
+      "jpeg": {
+        "bpp": 0.9388,
+        "psnr": 30.9138,
+        "ssim": 0.86873
+      }
+    },
+    "sk_chelsea.png": {
+      "label": "Chelsea-细毛发",
+      "base": {
+        "psnr": 33.2072,
+        "ssim": 0.9099,
+        "bpp": 1.11024,
+        "decode_fps": 873.4,
+        "bits_breakdown": {
+          "total_bits": 109141,
+          "header_bits": 112,
+          "pos_bits": 48000,
+          "chol_bits": 30774,
+          "col_bits": 30255
+        },
+        "encode_sec": 9.254,
+        "fp32_psnr": 35.7431,
+        "fp32_ssim": 0.93038,
+        "quant_drop_db": 2.5359
+      },
+      "ours": {
+        "psnr": 33.0845,
+        "ssim": 0.91081,
+        "bpp": 0.81013,
+        "decode_fps": 1054.6,
+        "bits_breakdown": {
+          "total_bits": 79639,
+          "header_bits": 112,
+          "pos_bits": 24315,
+          "chol_bits": 30341,
+          "col_bits": 24871
+        },
+        "encode_sec": 13.835,
+        "fp32_psnr": 34.4878,
+        "fp32_ssim": 0.92347,
+        "quant_drop_db": 1.4033
+      },
+      "jpeg": {
+        "bpp": 0.75993,
+        "psnr": 34.9909,
+        "ssim": 0.93082
+      }
+    }
+  },
+  "spectrum_error_chelsea": {
+    "baseline_mean_log_err": 0.51801,
+    "ours_mean_log_err": 0.35008
+  }
+}
